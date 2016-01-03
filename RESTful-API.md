@@ -17,7 +17,7 @@ data:{
 ```javascript
 {
 	status:401, //http状态码
-	message:""  //失败原因
+	result:""  //失败原因
 }
 ```
 ### postman测试
@@ -32,12 +32,37 @@ data:{
 	role:""
 }
 ```
+#### success 
+```javascript
+{
+  "status": 200,
+  "result": {
+    "username": "test6",
+    "password": "test6",
+    "role": "chief",
+    "_id": "5688afae3dfc1b9c151be3a1"
+  }
+}
+```
 ### GET /users or /users/:id
 获取用户列表或单个用户详细信息。
 ```javascript
-return {
-	id: {username:"",password:"",role:""},
-	id1: {username:"",password:"",role:""}
+{
+  "status": 200,
+  "result": [
+    {
+      "_id": "5688a92ada86fd0c0c9db35c",
+      "username": "test2",
+      "password": "test2",
+      "role": "chief"
+    },
+    {
+      "_id": "5688ae603a3cc1d02971f1f2",
+      "username": "test6",
+      "password": "test6",
+      "role": "chief"
+    }
+  ]
 }
 ```
 `id`是用户在数据库表中的唯一标识。
