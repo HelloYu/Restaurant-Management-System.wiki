@@ -26,7 +26,7 @@ data:{
 ### POST /users 
 添加用户
 ```javascript
-data:{
+{
 	username:"",
 	password:"",
 	role:""
